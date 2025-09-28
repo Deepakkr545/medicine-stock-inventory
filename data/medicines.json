@@ -1,0 +1,291 @@
+[
+  {
+    "id": "215a7697-5263-4928-9476-e7becfcf3b67",
+    "name": "ONGC",
+    "category": "COPD",
+    "type": "Tablets",
+    "salt": "Acebrophylline 200 mg",
+    "dosage": [
+      "M"
+    ],
+    "perStrip": 10,
+    "strips": 4,
+    "loose": 0
+  },
+  {
+    "id": "d9bc4806-2d30-4d55-bc93-21b44854f771",
+    "name": "Doxolin",
+    "category": "COPD",
+    "type": "Tablets",
+    "salt": "Doxofylline 400 mg",
+    "dosage": [
+      "N"
+    ],
+    "perStrip": 30,
+    "strips": 2,
+    "loose": 35
+  },
+  {
+    "id": "8829823f-328f-46ba-82b1-985e61e045a6",
+    "name": "Ivabrad",
+    "category": "COPD",
+    "type": "Tablets",
+    "salt": "Ivabradine HCL 5 mg",
+    "dosage": [
+      "M"
+    ],
+    "perStrip": 15,
+    "strips": 0,
+    "loose": 16
+  },
+  {
+    "id": "a98d0e85-3e4a-4ec5-8809-6c2eb7a37ae5",
+    "name": "Vivicort 6",
+    "category": "COPD",
+    "type": "Tablets",
+    "salt": "Deflazacort (6mg)",
+    "dosage": [
+      "M"
+    ],
+    "perStrip": 10,
+    "strips": 3,
+    "loose": 0
+  },
+  {
+    "id": "fbf8706d-5d79-4138-b0c2-ab1c4fdf787a",
+    "name": "Pirfenex",
+    "category": "COPD",
+    "type": "Tablets",
+    "salt": "Pirfenidone 200mg",
+    "dosage": [
+      "M",
+      "N"
+    ],
+    "perStrip": 15,
+    "strips": 3,
+    "loose": 0
+  },
+  {
+    "id": "c4ff843d-e59d-48ff-bfa3-922e239ace12",
+    "name": "Glycohale FB",
+    "category": "Rotacaps",
+    "type": "Capsules",
+    "salt": "Budesonide 400 mcg + Glycopyrronium 25 mcg + Formeterol Furarate 12 mcg",
+    "dosage": [
+      "N"
+    ],
+    "perStrip": 10,
+    "strips": 5,
+    "loose": 0
+  },
+  {
+    "id": "dc973903-af90-43ed-a400-2d41f6e34c73",
+    "name": "Foracort 400",
+    "category": "Rotacaps",
+    "type": "Rotacaps",
+    "salt": "Budesonide 400 mcg + Formeterol Furarate 6 mcg",
+    "dosage": [
+      "N"
+    ],
+    "perBottle": 30,
+    "bottles": 2,
+    "loose": 0
+  },
+  {
+    "id": "4c7d240b-f85e-47ff-a24a-703186f5d8e2",
+    "name": "Maxiflo 250",
+    "category": "Rotacaps",
+    "type": "Rotacaps",
+    "salt": "Formeterol Furarate 6 mcg + Fluticasone Propionate 250 mcg",
+    "dosage": [
+      "N"
+    ],
+    "perBottle": 30,
+    "bottles": 2,
+    "loose": 0
+  },
+  {
+    "id": "e4156f6b-48d1-471e-96e1-c1889f727a9c",
+    "name": "Levolin",
+    "category": "Rotacaps",
+    "type": "Rotacaps",
+    "salt": "Levosalbutamol 100 mcg",
+    "dosage": [
+      "N"
+    ],
+    "perBottle": 30,
+    "bottles": 0,
+    "loose": 27
+  },
+  {
+    "id": "09317fcf-b517-4689-81d1-ae2d6b0aaafd",
+    "name": "Matiz Plus",
+    "category": "Liver",
+    "type": "Tablets",
+    "salt": "Mebeverine 135mg + Chlordiazepoxide 5mg",
+    "dosage": [
+      "M"
+    ],
+    "perStrip": 15,
+    "strips": 2,
+    "loose": 3
+  },
+  {
+    "id": "e5d5cbc8-272f-4879-98b5-e577737cbecc",
+    "name": "Gabafix-50",
+    "category": "Liver",
+    "type": "Tablets",
+    "salt": "Pregabalin 50 mg",
+    "dosage": [
+      "N"
+    ],
+    "perStrip": 10,
+    "strips": 4,
+    "loose": 0
+  },
+  {
+    "id": "d7debf06-e74b-4e1c-9620-b5d749f261e4",
+    "name": "Budecort 0.5 mg Respules (2 ml Each)",
+    "category": "Respules",
+    "type": "Respules",
+    "salt": "Budesonide 0.5mg",
+    "dosage": [
+      "M"
+    ],
+    "perBag": 5,
+    "bags": 6,
+    "loose": 0
+  },
+  {
+    "id": "c649f4e1-1998-473f-bd7c-3ce60e8adee0",
+    "name": "Levolin 0.63 mg Respules (2.5 ml Each)",
+    "category": "Respules",
+    "type": "Respules",
+    "salt": "Levosalbutamol 0.63mg",
+    "dosage": [
+      "M"
+    ],
+    "perBag": 5,
+    "bags": 6,
+    "loose": 0
+  },
+  {
+    "id": "756fc364-d105-4449-8fa3-0aecb5644583",
+    "name": "Glycohale Respules (1ml Each)",
+    "category": "Respules",
+    "type": "Respules",
+    "salt": "Glycopyrrolate 25mcg",
+    "dosage": [
+      "M"
+    ],
+    "perBag": 5,
+    "bags": 2,
+    "loose": 3
+  },
+  {
+    "id": "5f73cda6-17c8-4dd4-b029-7e52665dc3f4",
+    "name": "Torsinex",
+    "category": "Other",
+    "type": "Tablets",
+    "salt": "Torsemide 10 mg",
+    "dosage": [
+      "M"
+    ],
+    "perStrip": 10,
+    "strips": 1,
+    "loose": 0
+  },
+  {
+    "id": "179592e4-c811-4895-bd89-b19c32573afc",
+    "name": "Evion",
+    "category": "Multivitamins",
+    "type": "Capsules",
+    "salt": "Vitamin E 600 mg",
+    "dosage": [
+      "A"
+    ],
+    "perStrip": 10,
+    "strips": 3,
+    "loose": 0
+  },
+  {
+    "id": "abc72cba-823a-44bb-b1f4-7cea3ea6536b",
+    "name": "Limecee",
+    "category": "Multivitamins",
+    "type": "Tablets",
+    "salt": "Vitamin C 500 mg",
+    "dosage": [
+      "M",
+      "N"
+    ],
+    "perStrip": 15,
+    "strips": 2,
+    "loose": 10
+  },
+  {
+    "id": "dd14b0df-0e85-4488-9f7a-a57754121199",
+    "name": "Mucinac 200",
+    "category": "Other",
+    "type": "Tablets",
+    "salt": "Acetylcysteine 200 mg",
+    "dosage": [
+      "N"
+    ],
+    "perStrip": 10,
+    "strips": 3,
+    "loose": 0
+  },
+  {
+    "id": "fce97c60-efcf-4231-b575-f950fa68ee72",
+    "name": "Mucinac 600",
+    "category": "Other",
+    "type": "Tablets",
+    "salt": "Acetylcysteine 600 mg",
+    "dosage": [
+      "N"
+    ],
+    "perStrip": 10,
+    "strips": 1,
+    "loose": 0
+  },
+  {
+    "id": "3940e75f-1c67-4c37-89f1-43f06ebc6081",
+    "name": "Aciloc 150",
+    "category": "Other",
+    "type": "Tablets",
+    "salt": "Ranitidine 150 mg",
+    "dosage": [
+      "M",
+      "N"
+    ],
+    "perStrip": 30,
+    "strips": 2,
+    "loose": 0
+  },
+  {
+    "id": "d2f34d9a-cab9-40ae-a6a7-5f5bcef59a55",
+    "name": "Ambrolite 30",
+    "category": "Other",
+    "type": "Tablets",
+    "salt": "Ambroxol 30 mg",
+    "dosage": [
+      "N"
+    ],
+    "perStrip": 10,
+    "strips": 3,
+    "loose": 0
+  },
+  {
+    "id": "cd7faa83-28cd-4a8d-a18d-5c30111c837b",
+    "name": "Urilosin D",
+    "category": "Other",
+    "type": "Tablets",
+    "salt": "Tamsulosin 0.4mg + Dutasteride 0.5mg",
+    "dosage": [
+      "N"
+    ],
+    "perStrip": 10,
+    "strips": 3,
+    "loose": 0
+  }
+]
